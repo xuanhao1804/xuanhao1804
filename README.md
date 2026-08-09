@@ -37,13 +37,26 @@ Building modern web applications, AI-powered tools and products that solve real-
 
 ---
 
+## 🧩 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/xuanhao1804/">
+    <img
+      src="https://github-readme-leetcode-card.romitsagu.com/xuanhao1804?theme=dark"
+      alt="LeetCode stats for xuanhao1804"
+    />
+  </a>
+</p>
+
+---
+
 ## 🌱 Currently Learning
 
 ```text
 ☁️ AWS
 🤖 AI Engineering
-🏗 System Design
-📦 Software Architecture
+<!-- 🏗 System Design -->
+<!-- 📦 Software Architecture -->
 ```
 
 ---
