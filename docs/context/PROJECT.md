@@ -1,15 +1,15 @@
 # Project Context
 
-Last verified: 2026-09-19
+Last verified: 2026-12-04
 
 ## Purpose and domain
 
-This is the special GitHub profile repository for [`xuanhao1804`](https://github.com/xuanhao1804). GitHub renders its root `README.md` on the account profile. The content presents Harry as a full-stack developer and GenAI explorer, links to a portfolio and LeetCode profile, and displays technology and activity graphics.
+This is the special GitHub profile repository for [`xuanhao1804`](https://github.com/xuanhao1804). GitHub renders its root `README.md` on the account profile. The content presents Harry (Nguyễn Xuân Hào) as a Software Engineer in Hanoi, Vietnam, highlights shipped experience and technical writing via `harrylee.dev`, showcases a custom Light/Dark Spidey-Tech HUD Bento layout, and links his LeetCode profile.
 
 ## Stack and runtime
 
-- Content: GitHub Flavored Markdown with embedded HTML.
-- Local media: `spiderman.gif`.
+- Content: GitHub Flavored Markdown with embedded HTML `<table>` Bento grids and `<picture>` Light/Dark theme switching.
+- Local media: `spiderman.gif` (trimmed 77-frame animation) and custom Light/Dark SVG assets under `assets/` (`hero`, `focus`, `stack`, `footer`).
 - Package manager: none.
 - Runtime requirement: none; GitHub performs profile rendering.
 - Dependency manifests and lockfiles: none.
@@ -17,24 +17,23 @@ This is the special GitHub profile repository for [`xuanhao1804`](https://github
 
 ## Architecture and data flow
 
-`README.md` is the single content entry point. GitHub reads it directly from the default branch and renders it on the profile. The README references one repository-local GIF and several remote image services. There is no application data flow, build artifact, server, or client bundle.
+`README.md` is the single content entry point. GitHub reads it directly from the default branch and renders it on the profile. The README references repository-local visuals (`spiderman.gif` and Light/Dark SVGs in `assets/`) plus one external LeetCode stats SVG card. There is no application data flow, build artifact, server, or client bundle.
 
 Important paths:
 
-- `README.md` — profile content and embedded external graphics.
-- `spiderman.gif` — local visual used by the README.
-- `AGENTS.md` — mandatory Codex workflow entry point.
+- `README.md` — profile content, Bento table layout, and `<picture>` asset references.
+- `spiderman.gif` — local animated visual used by the README.
+- `assets/` — custom repo-local Light and Dark HUD SVGs (`hero-*`, `focus-*`, `stack-*`, `footer-*`).
+- `AGENTS.md` — mandatory workflow entry point.
 - `docs/context/` — durable project, state, decision, history, and session memory.
 - `docs/superpowers/specs/` — approved design records.
 - `.github/ISSUE_TEMPLATE/codex-task.md` — standard top-level task template.
 
 ## External integrations
 
-- `readme-typing-svg.demolab.com` renders the animated heading.
-- `skillicons.dev` renders the technology icon grid.
-- `github-readme-leetcode-card.romitsagu.com` renders the LeetCode card.
+- `leetcard.jacoblin.cool` renders the Light/Dark LeetCode card (`border=0&animation=false`).
 - `leetcode.com/u/xuanhao1804/` is the card's destination.
-- `www.harrylee.dev` is the linked portfolio.
+- `www.harrylee.dev` and `www.harrylee.dev/blog` are the linked portfolio and technical blog.
 
 Remote graphics are availability dependencies only; no credentials or API keys are stored.
 

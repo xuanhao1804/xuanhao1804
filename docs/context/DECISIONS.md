@@ -21,3 +21,13 @@ This file records only choices that should constrain or inform future work. New 
 - **Related Issue:** [#1](https://github.com/xuanhao1804/xuanhao1804/issues/1)
 - **Related PR:** None.
 - **Related commit:** [`db15c08773561359488d1511c43c0f893d78f7f5`](https://github.com/xuanhao1804/xuanhao1804/commit/db15c08773561359488d1511c43c0f893d78f7f5) and this implementation commit.
+
+## 2026-12-04 — Use repo-local Light/Dark HUD SVGs inside native GitHub Bento tables
+
+- **Decision:** Replace third-party hero typing banners and icon grids with repo-hosted, transparent-background Light/Dark SVGs under `assets/` paired via `<picture>` inside GitHub-native `<table>` Bento grids, keep clickable navigation in HTML/Markdown outside SVGs, and use `leetcard.jacoblin.cool` (`border=0`) for theme-matched LeetCode stats.
+- **Context:** GitHub Flavored Markdown strips `border="0"` and inline CSS on `<table>` (forcing `1px` rectangular cell borders), disables hyperlinks and external `@import` fonts inside `<img>`-loaded SVGs, and treats `#gh-*-mode-only` URL fragments as legacy. Meanwhile the earlier third-party typing SVG, emoji lists, exposed code-block comments, and dark-only LeetCode card looked generic and clashed on Light Mode.
+- **Rationale:** Transparent repo-local SVGs eliminate box-inside-a-box double borders, avoid external banner/icon outages, support full `prefers-color-scheme` Light/Dark parity, and keep recruiter-focused work highlights directly editable in Markdown.
+- **Consequences:** Visual copy inside `hero`, `focus`, and `stack` SVGs must be edited in paired `-light.svg` / `-dark.svg` files under `assets/` (using safe system/monospace fonts and `gradientUnits="userSpaceOnUse"` on zero-height lines); clickable destinations (`harrylee.dev`, `harrylee.dev/blog`, LeetCode) remain standard HTML links outside SVGs.
+- **Related Issue:** [#4](https://github.com/xuanhao1804/xuanhao1804/issues/4)
+- **Related PR:** None.
+- **Related commit:** Implementation commit recorded in Issue #4.

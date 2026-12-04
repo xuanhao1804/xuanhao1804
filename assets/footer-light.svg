@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 28" width="860" height="28" fill="none">
+  <defs>
+    <linearGradient id="fadeL-light" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="410" y2="0">
+      <stop offset="0%" stop-color="#6e7781" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#6e7781" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fadeR-light" gradientUnits="userSpaceOnUse" x1="450" y1="0" x2="840" y2="0">
+      <stop offset="0%" stop-color="#6e7781" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6e7781" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="14" x2="410" y2="14" stroke="url(#fadeL-light)" stroke-width="1.25"/>
+  <line x1="450" y1="14" x2="840" y2="14" stroke="url(#fadeR-light)" stroke-width="1.25"/>
+
+  <!-- Minimal geometric Spider-HUD emblem -->
+  <g transform="translate(430, 14)">
+    <polygon points="0,-9 8,-4.5 8,4.5 0,9 -8,4.5 -8,-4.5" stroke="#0969da" stroke-width="1.35" fill="none" opacity="0.9"/>
+    <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#d0d7de" stroke-width="1"/>
+    <line x1="6.5" y1="-3.8" x2="-6.5" y2="3.8" stroke="#d0d7de" stroke-width="1"/>
+    <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="0" cy="0" r="2.3" fill="#cf222e"/>
+  </g>
+</svg>

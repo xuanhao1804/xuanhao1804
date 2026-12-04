@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 205" width="600" height="205" fill="none">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot-live { animation: pulse 2.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Subtle Spider-web geometric corner accent (upper right) -->
+  <g opacity="0.10" stroke="#0969da" stroke-width="1">
+    <line x1="592" y1="8" x2="495" y2="8"/>
+    <line x1="592" y1="8" x2="508" y2="62"/>
+    <line x1="592" y1="8" x2="544" y2="96"/>
+    <line x1="592" y1="8" x2="592" y2="108"/>
+    <path d="M 556 8 Q 558 32 572 46 Q 582 54 592 54"/>
+    <path d="M 522 8 Q 528 50 555 72 Q 572 86 592 86"/>
+  </g>
+
+  <!-- Minimal HUD corner brackets -->
+  <path d="M 6 18 V 6 H 18" stroke="#cf222e" stroke-width="2" stroke-linecap="square"/>
+  <path d="M 582 199 H 594 V 187" stroke="#0969da" stroke-width="2" stroke-linecap="square"/>
+
+  <!-- Telemetry Header -->
+  <circle class="dot-live" cx="27" cy="24" r="3.5" fill="#cf222e"/>
+  <text x="39" y="28" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1" fill="#6e7781">SYS://XUANHAO1804  ·  HANOI, VN</text>
+  <text x="576" y="28" text-anchor="end" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#6e7781">WEB-NET · ACTIVE</text>
+
+  <!-- Main Identity -->
+  <text x="24" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328">Harry (Nguyễn Xuân Hào)</text>
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0969da">Software Engineer</text>
+
+  <!-- Positioning Summary -->
+  <text x="24" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Shipping production web, mobile &amp; commerce apps with TypeScript,</text>
+  <text x="24" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">React, React Native &amp; Node.js — plus practical AI-assisted workflows.</text>
+
+  <!-- Domain Tags -->
+  <rect x="24" y="164" width="42" height="24" rx="6" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+  <text x="45.0" y="180.0" text-anchor="middle" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#0969da">WEB</text>
+  <rect x="74" y="164" width="61" height="24" rx="6" fill="#fff0f1" stroke="#ffcecf" stroke-width="1"/>
+  <text x="104.5" y="180.0" text-anchor="middle" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#cf222e">MOBILE</text>
+  <rect x="143" y="164" width="74" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="180.0" y="180.0" text-anchor="middle" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1f2328">COMMERCE</text>
+  <rect x="225" y="164" width="100" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="275.0" y="180.0" text-anchor="middle" font-family="ui-monospace, 'Cascading Code', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1f2328">AI WORKFLOWS</text>
+</svg>
