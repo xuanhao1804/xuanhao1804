@@ -1,72 +1,55 @@
-<table>
-  <tr>
-    <td width="70%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-        <img src="./assets/hero-light.svg" width="100%" alt="Harry (Nguyễn Xuân Hào) — Software Engineer HUD header" />
-      </picture>
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="./spiderman.gif" width="100%" alt="Swinging Spider-Man animation" />
-    </td>
-  </tr>
-</table>
+# Hey, I'm Harry
 
-<p>
-  <strong>Portfolio:</strong> <a href="https://www.harrylee.dev">harrylee.dev</a>
-  &nbsp;·&nbsp;
-  <strong>Writing:</strong> <a href="https://www.harrylee.dev/blog">harrylee.dev/blog</a>
-  &nbsp;·&nbsp;
-  <strong>DSA:</strong> <a href="https://leetcode.com/u/xuanhao1804/">LeetCode (xuanhao1804)</a>
-</p>
+<img align="right" width="255" alt="Swinging Spider-Man animation" src="./spiderman.gif" />
 
-<table>
-  <tr>
-    <td width="54%" valign="top">
-      <h3>Selected Work</h3>
-      <ul>
-        <li><strong>BigtreeLand (Tree Bii)</strong> <em>(2026)</em> — CMS data-entry platform and mobile exam-prep app (<code>React</code>, <code>React Native</code>, <code>Node.js</code>).</li>
-        <li><strong>BSS Group · Simicart</strong> <em>(2025–2026)</em> — Shopify mobile app builder across React/Node.js CMS and <code>React Native</code> apps (<code>Shopify</code>, <code>Liquid</code>).</li>
-        <li><strong>Therafyx</strong> <em>(2025 · Freelance)</em> — Voiceflow AI chatbot integration with custom data storage and guided support flows.</li>
-        <li><strong>FPT Software · AkaAT</strong> <em>(2024 · Intern)</em> — Test-management platform across frontend, backend, UX, and reliability.</li>
-        <li><strong>Writing</strong> — Engineering and career essays at <a href="https://www.harrylee.dev/blog">harrylee.dev/blog</a>.</li>
-      </ul>
-    </td>
-    <td width="46%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
-        <img src="./assets/focus-light.svg" width="100%" alt="Currently exploring AWS, AI Engineering, and System Design" />
-      </picture>
-    </td>
-  </tr>
-</table>
+**Software Engineer** · Hanoi, Vietnam
 
-<table>
-  <tr>
-    <td width="48%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-        <img src="./assets/stack-light.svg" width="100%" alt="Core production tech stack grouped by Web and Mobile, Backend and Data, and Tools and AI" />
-      </picture>
-    </td>
-    <td width="52%" align="center" valign="middle">
-      <a href="https://leetcode.com/u/xuanhao1804/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/xuanhao1804?theme=dark&amp;border=0&amp;animation=false" />
-          <img src="https://leetcard.jacoblin.cool/xuanhao1804?theme=light&amp;border=0&amp;animation=false" width="100%" alt="LeetCode stats for xuanhao1804" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+Building web and mobile products, commerce apps, and practical AI workflows.
+
+- **Focus:** TypeScript, React, React Native & Node.js
+- **Writing:** Essays & notes at [harrylee.dev/blog](https://www.harrylee.dev/blog)
+- **Portfolio:** [harrylee.dev](https://www.harrylee.dev)
+
+<br clear="right" />
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <img src="./assets/footer-light.svg" width="100%" alt="Spider-HUD section divider" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img src="./assets/divider-light.svg" width="100%" alt="Spider-HUD section divider" />
   </picture>
 </p>
 
+<h3 align="center">Tech Stack</h3>
+
 <p align="center">
-  Hanoi, Vietnam &nbsp;·&nbsp; <a href="https://www.harrylee.dev">harrylee.dev</a> &nbsp;·&nbsp; <a href="https://www.harrylee.dev/blog">Blog</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,java,spring,mysql,mongodb,git,remix,postman,prisma&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,java,spring,mysql,mongodb,git,remix,postman,prisma&perline=8&theme=light" alt="Tech stack icons: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, NestJS, Java, Spring, MySQL, MongoDB, Git, Remix, Postman, and Prisma" />
+  </picture>
 </p>
+
+<h3 align="center">LeetCode</h3>
+
+<p align="center">
+  <a href="https://leetcode.com/u/xuanhao1804/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/xuanhao1804?theme=dark&amp;animation=false" />
+      <img src="https://leetcard.jacoblin.cool/xuanhao1804?theme=light&amp;animation=false" alt="LeetCode stats for xuanhao1804" />
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">Currently Exploring</h3>
+
+<p align="center">
+  <kbd>AWS</kbd> &nbsp;·&nbsp; <kbd>AI Engineering</kbd> &nbsp;·&nbsp; <kbd>System Design</kbd>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <img src="./assets/divider-light.svg" width="100%" alt="Spider-HUD footer divider" />
+  </picture>
+</p>
+
+<p align="center">Thanks for swinging by — find more at <a href="https://www.harrylee.dev">harrylee.dev</a></p>

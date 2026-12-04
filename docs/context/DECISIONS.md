@@ -22,12 +22,22 @@ This file records only choices that should constrain or inform future work. New 
 - **Related PR:** None.
 - **Related commit:** [`db15c08773561359488d1511c43c0f893d78f7f5`](https://github.com/xuanhao1804/xuanhao1804/commit/db15c08773561359488d1511c43c0f893d78f7f5) and this implementation commit.
 
-## 2026-12-04 — Use repo-local Light/Dark HUD SVGs inside native GitHub Bento tables
+## 2026-12-04 — Use repo-local Light/Dark HUD SVGs inside native GitHub Bento tables *(Superseded on 2026-12-05 by the open Spidey-Minimalist decision below)*
 
 - **Decision:** Replace third-party hero typing banners and icon grids with repo-hosted, transparent-background Light/Dark SVGs under `assets/` paired via `<picture>` inside GitHub-native `<table>` Bento grids, keep clickable navigation in HTML/Markdown outside SVGs, and use `leetcard.jacoblin.cool` (`border=0`) for theme-matched LeetCode stats.
 - **Context:** GitHub Flavored Markdown strips `border="0"` and inline CSS on `<table>` (forcing `1px` rectangular cell borders), disables hyperlinks and external `@import` fonts inside `<img>`-loaded SVGs, and treats `#gh-*-mode-only` URL fragments as legacy. Meanwhile the earlier third-party typing SVG, emoji lists, exposed code-block comments, and dark-only LeetCode card looked generic and clashed on Light Mode.
 - **Rationale:** Transparent repo-local SVGs eliminate box-inside-a-box double borders, avoid external banner/icon outages, support full `prefers-color-scheme` Light/Dark parity, and keep recruiter-focused work highlights directly editable in Markdown.
-- **Consequences:** Visual copy inside `hero`, `focus`, and `stack` SVGs must be edited in paired `-light.svg` / `-dark.svg` files under `assets/` (using safe system/monospace fonts and `gradientUnits="userSpaceOnUse"` on zero-height lines); clickable destinations (`harrylee.dev`, `harrylee.dev/blog`, LeetCode) remain standard HTML links outside SVGs.
+- **Consequences:** Superseded during Issue #4 follow-up because boxed table borders and career history felt heavy compared to an open single-column profile.
 - **Related Issue:** [#4](https://github.com/xuanhao1804/xuanhao1804/issues/4)
 - **Related PR:** None.
-- **Related commit:** Implementation commit recorded in Issue #4.
+- **Related commit:** [`146eb5edb1726550ada76fc2420e959de67d0ed2`](https://github.com/xuanhao1804/xuanhao1804/commit/146eb5edb1726550ada76fc2420e959de67d0ed2).
+
+## 2026-12-05 — Keep profile README open, simple, and free of boxed grids or career history
+
+- **Decision:** Keep `README.md` as an open, borderless single-column profile intro (relying on `harrylee.dev` for career/CV history), preserve `skillicons.dev` and `leetcard.jacoblin.cool` wrapped in `<picture>` for Light/Dark parity, use native `<kbd>` pills for `Currently Exploring`, and limit repo-local SVGs to subtle Light/Dark section dividers (`assets/divider-{light,dark}.svg`).
+- **Context:** User feedback on commit `146eb5e` rejected boxed `<table>` borders and career history inside the GitHub README, preferring the airy simplicity of the original profile while removing AI-template boilerplate and visual flaws.
+- **Rationale:** Preserves the clean native GitHub feel and vibrant tech icons while eliminating redundant typing/header text, emoji bullet lists, exposed `<!-- -->` code comments, Light/Dark mismatches, and GIF bottom artifacts.
+- **Consequences:** `README.md` remains fast to edit in Markdown/HTML with minimal SVG overhead; employer/project history lives on `harrylee.dev` rather than being duplicated on GitHub.
+- **Related Issue:** [#4](https://github.com/xuanhao1804/xuanhao1804/issues/4)
+- **Related PR:** None.
+- **Related commit:** Follow-up commit recorded in Issue #4.
