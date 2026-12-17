@@ -1,6 +1,6 @@
 # Project Context
 
-Last verified: 2026-12-05
+Last verified: 2026-12-18
 
 ## Purpose and domain
 
@@ -72,4 +72,5 @@ For documentation changes, also validate required headings, repository-relative 
 
 - External cards and icon services may be temporarily unavailable independently of this repository.
 - GitHub's Markdown renderer controls the final profile layout; `<picture>` Light/Dark switching follows OS `prefers-color-scheme`.
+- GitHub's HTML sanitizer and Camo rewriter parse `<source srcset="...">` as comma-separated image candidates, so commas inside query parameters (such as `skillicons.dev`'s `i=...`) must be percent-encoded as `%2C` to avoid URL truncation on GitHub.
 - The repository contains no product code, so verification is structural and visual rather than executable.

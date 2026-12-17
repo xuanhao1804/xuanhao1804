@@ -23,8 +23,8 @@ Building web and mobile products, commerce apps, and practical AI workflows.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,java,spring,mysql,mongodb,git,remix,postman,prisma&perline=8&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,nestjs,java,spring,mysql,mongodb,git,remix,postman,prisma&perline=8&theme=light" alt="Tech stack icons: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, NestJS, Java, Spring, MySQL, MongoDB, Git, Remix, Postman, and Prisma" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cjava%2Cspring%2Cmysql%2Cmongodb%2Cgit%2Cremix%2Cpostman%2Cprisma&amp;perline=8&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cjava%2Cspring%2Cmysql%2Cmongodb%2Cgit%2Cremix%2Cpostman%2Cprisma&amp;perline=8&amp;theme=light" alt="Tech stack icons: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, NestJS, Java, Spring, MySQL, MongoDB, Git, Remix, Postman, and Prisma" />
   </picture>
 </p>
 
